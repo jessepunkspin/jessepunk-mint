@@ -1,0 +1,25 @@
+{
+  "name": "Noir Mysteries",
+  "short_name": "Noir",
+  "description": "A procedural detective mystery game.",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#1a1a1a",
+  "farcaster": {
+    "version": "1",
+    "manifest_version": "1",
+    "account_association": {
+      "header": "eyJmaWQiOiA4ODg4ODgsICJ0eXBlIjogImN1c3RvZHkiLCAia2V5IjogIjB4MTIzNDU2Nzg5MGFiY2RlZiJ9",
+      "payload": "eyJkb21haW4iOiAiZXhhbXBsZS5jb20ifQ",
+      "signature": "MHhhYmNkZWYxMjM0NTY3ODkw"
+    }
+  }
+}

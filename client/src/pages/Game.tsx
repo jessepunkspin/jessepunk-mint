@@ -9,6 +9,7 @@ import { Search, CheckCircle, XCircle, AlertCircle, FileQuestion, Users } from "
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import { cn } from "@/lib/utils";
+import { Link } from "wouter";
 import {
   Dialog,
   DialogContent,
@@ -111,6 +112,15 @@ export default function Game() {
               >
                 Open New Case
               </Button>
+              
+              <Link href="/mint">
+                <Button 
+                  variant="outline"
+                  className="mt-4 ml-4 border-white/20 text-white hover:bg-white/10 font-display uppercase tracking-widest"
+                >
+                  Mint Detective Badge
+                </Button>
+              </Link>
             </motion.div>
           </div>
         )}
