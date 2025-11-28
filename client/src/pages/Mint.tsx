@@ -84,11 +84,11 @@ export default function MintPage() {
                   to: account.address,
                   quantity: BigInt(mintCount),
                 })}
-                onTransactionConfirmed={(tx) => {
+                onTransactionConfirmed={(tx: any) => {
                   alert("Mint Successful!");
                   console.log(tx);
                 }}
-                onError={(error) => {
+                onError={(error: any) => {
                   console.error(error);
                   alert("Mint Failed. Check console.");
                 }}
