@@ -29,7 +29,7 @@ export default function MintPage() {
       
       <Link href="/">
         <button className="absolute top-6 left-6 flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors font-display tracking-widest uppercase text-sm">
-          <ArrowLeft className="w-4 h-4" /> Back to Case
+          <ArrowLeft className="w-4 h-4" /> Back to Home
         </button>
       </Link>
 
@@ -43,10 +43,9 @@ export default function MintPage() {
         </div>
 
         <div className="text-center mt-6 mb-8">
-          <h1 className="text-3xl font-display mb-2">Official Detective Badge</h1>
+          <h1 className="text-3xl font-display mb-2">JessePunk Legendary Angel</h1>
           <p className="text-muted-foreground text-sm">
-            Mint your verified credentials on the Base network. 
-            Required for accessing high-clearance cases.
+            The official collectible from the JessePunk universe.
           </p>
         </div>
 
@@ -103,7 +102,7 @@ export default function MintPage() {
                   fontWeight: "bold",
                 }}
               >
-                Mint Badge
+                Mint Legendary Angel
               </TransactionButton>
               
               <p className="text-xs text-center text-muted-foreground/50 font-mono">

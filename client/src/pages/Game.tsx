@@ -81,7 +81,7 @@ export default function Game() {
       <header className="border-b border-white/10 bg-black/40 backdrop-blur-md p-4 flex justify-between items-center sticky top-0 z-50">
         <div className="flex items-center gap-3">
           <Search className="w-6 h-6 text-primary" />
-          <h1 className="text-xl font-display tracking-wider text-white">NOIR MYSTERIES</h1>
+          <h1 className="text-xl font-display tracking-wider text-white">JessePunk</h1>
         </div>
         {playerChar && (
           <div className="flex items-center gap-3">
@@ -101,24 +101,17 @@ export default function Game() {
               animate={{ opacity: 1, scale: 1 }}
               className="max-w-2xl bg-black/60 backdrop-blur-sm p-12 border border-white/10 rounded-lg shadow-2xl"
             >
-              <h2 className="text-6xl font-display mb-6 text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">COLD CASE</h2>
+              <h2 className="text-6xl font-display mb-6 text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.3)]">JessePunk Legendary Angel</h2>
               <p className="text-xl text-gray-400 mb-8 font-light">
-                A procedural detective experience. Gather clues, connect the dots, solve the crime.
+                The official collectible from the JessePunk universe. Mint your Legendary Angel to unlock early supporter status, future rewards, and exclusive access inside the JessePunk ecosystem.
               </p>
-              <Button 
-                size="lg" 
-                onClick={startGame}
-                className="text-xl px-8 py-6 font-display uppercase tracking-widest bg-primary hover:bg-primary/90 text-white shadow-[0_0_20px_rgba(220,38,38,0.4)] transition-all hover:scale-105"
-              >
-                Open New Case
-              </Button>
               
               <Link href="/mint">
                 <Button 
-                  variant="outline"
-                  className="mt-4 ml-4 border-white/20 text-white hover:bg-white/10 font-display uppercase tracking-widest"
+                  size="lg"
+                  className="text-xl px-8 py-6 font-display uppercase tracking-widest bg-primary hover:bg-primary/90 text-white shadow-[0_0_20px_rgba(220,38,38,0.4)] transition-all hover:scale-105"
                 >
-                  Mint Detective Badge
+                  Mint Legendary Angel
                 </Button>
               </Link>
             </motion.div>
